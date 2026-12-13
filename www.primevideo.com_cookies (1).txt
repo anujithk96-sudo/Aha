@@ -1,0 +1,18 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.primevideo.com	TRUE	/	TRUE	1831693777	session-id	261-4695812-4274358
+.primevideo.com	TRUE	/	FALSE	1826459841	i18n-prefs	USD
+.primevideo.com	TRUE	/	FALSE	1826459841	lc-main-av	en_US
+.primevideo.com	TRUE	/	TRUE	1826459841	ubid-main-av	258-8185152-2704365
+.primevideo.com	TRUE	/	FALSE	1828669834	av-timezone	Asia/Calcutta
+.primevideo.com	TRUE	/	TRUE	1826459839	sst-main-av	Sst1|PQIq0nIV5m5UIkHbZR3Pr4zcB55K4Sk2dEQTdRsQNQ7rvhxMVy1jrKV4vMwMvoaJzq9qJvW2s1M5HiR8olPX1QjvnmJBGGG_SPEjnD_CzShX7yUa9SoqH7VVtz1WuiImfqB4UX1lgewAk2XlCeYDqQCbsH1dUW4oPOp64xn9oh4AR2MRc6dMYDKXFc6pQSXkRN8URjpm0zhiwi8qaKJA0sHiLwUhGwqxXj0Gvn063RkzWauHphq1nQMsGE502R1x9Y7L
+.primevideo.com	TRUE	/	TRUE	1826459841	session-id-time	2082787201l
+.primevideo.com	TRUE	/	TRUE	1828669440	x-main-av	"Wir3rNsAI81@10ZRqx6RfzjIpOgQcfkTv@Ipsecc?6ZLcUk6TbDA4uQHTkrgWBH4"
+.primevideo.com	TRUE	/	TRUE	1828669717	sess-at-main-av	QP9F31tSkGXsRIgf90NQmz8urWWO4hngRP97Xtv6MOk=
+.primevideo.com	TRUE	/	TRUE	1828669717	at-main-av	Atza|gQDDcB3NAwEBArohRr_-jaV2QSZ4vCE_EzwlPhBxS-TVzhjr9vjzjCjQG8ZZDMeqMkexJres8f-CL5PXHVOT9g7dkcNUI5RyUsARzEbHQtKpcmiiTVSPWMEJJyqxRjkBPyK4-seSIhSqgtd8KTTpVST8-OKPpX6GS83yrNA_GlhBFKLcob8a7k-ZbBUlXobsf2qQIkzRqsvqxVPrO9xY0s0slwoXZyuEATdqGnQ9ZTlsKnGb9e3EEiVq_WNM1Bw03rWBzwFh2xF9c1UjtxOqbCt4jb31DwtF44Kbxmjm6vFRFQH6ChLPF0ppWLl1KtCgYVPYXSJS7vHoLfhpDIRY2ycSue-_ardlPXXYrPPnVs4SvOey9B3c00yTM6OMklR8PGJlAPPVYh6GHRQwofR2uq1waaCqhUTD7vkE9yG9aUQ4p6aQjFlEfsp26Gdnwc2pLkdUwuVW4ceiL_TrrrncI2qqi5ryg64KqEBS3Z28S4YnJ0N0cRT5_FtelkRtUD8YHk67SfnKmQVxPe4PGhA3SWz21XxzgxSm1bVbkWlLsoAw7PeaT_xfr9-P
+.primevideo.com	TRUE	/	TRUE	1828669717	session-token	wOIWrZJjzvVdHf1koLV0F/cB9p7USj4bB5pwmTtEoMQLFna/io/RsVdFYgh+cBwu7Xc/uJP75SDuImXr5ypSMfvpl9ngNLTPiStrnZFMf/2IpNyhu616e3dAN57FZzxkq5aO3zHHua8nwId4BUBh89/s8wR1XpTqIeGzR30dUkSwDNaVZA4JSByNMt7QHFdqEA443rj70+uG2W9R3H5xqVgKMBOFQXW3fuT/jyeL3pCUanpGp5W8ivVkxzDVzsUZWDheXDLB0HtOJQHIZWlXYV0W6QHC/ypKSJkhLOOHWBx0wUJfvTtTEw==
+.primevideo.com	TRUE	/	TRUE	1799725717	av-profile	cGlkPWFtem4xLmFjdG9yLnBlcnNvbi5vaWQuQUlHSUdBNjJOOUVaSyZ0aW1lc3RhbXA9MTc5NzEzMzcxNzY1MSZ2ZXJzaW9uPXYx.gy19j6aiCQdvy31cSkHrlfpcXbrfBB4f2yhtyCmjPqIOAAAAAQAAAABrHhWVcmF3AAAAAPgWC9WfHH8iB-olH_E9xQ
+www.primevideo.com	FALSE	/	FALSE	1827373737	csm-hit	tb:HY33G4XTQ9666FSV04VK+s-KHWS4FATDJ9A4GYJ7H51|1797133737454&t:1797133737454&adb:adblk_no
+www.primevideo.com	FALSE	/	FALSE	1797220231	rxc	AIHbOGmtexJG8XNiC84
