@@ -73,8 +73,8 @@ async def get_link(client, message):
     url = message.text.strip()
     user_id = message.from_user.id
 
-    # ലിങ്കിൽ hotstar.com ഉണ്ടോ എന്ന് പരിശോധിക്കുന്നു
-    if "aha.video" in url.lower():
+    # ലിങ്കിൽ primevideo.com ഉണ്ടോ എന്ന് പരിശോധിക്കുന്നു
+    if "primevideo.com" in url.lower():
         USER_URLS[user_id] = url
         keyboard = InlineKeyboardMarkup([
             [
