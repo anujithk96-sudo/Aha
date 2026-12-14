@@ -111,14 +111,43 @@ async def back_to_start_callback(client, callback_query: CallbackQuery):
     )
 
 
+def _fetch_title(url):
+    ydl_opts = {"quiet": True, "no_warnings": True, "skip_download": True}
+    if os.path.exists("cookies.txt"):
+        ydl_opts["cookiefile"] = "cookies.txt"
+    with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+        info = ydl.extract_info(url, download=False)
+        return info.get("title") or url
+
+
 # https ലിങ്കുകൾ ഉൾപ്പെടെയുള്ള ലിങ്കുകൾ ഓട്ടോമാറ്റിക്കായി തിരിച്ചറിയുന്ന ഹാൻഡ്‌ലർ
 @app.on_message(filters.text & filters.private & ~filters.command("start"))
 async def get_link(client, message):
     url = message.text.strip()
     user_id = message.from_user.id
+    url_lower = url.lower()
 
-    if "primevideo.com" in url.lower():
+    supported_domains = (
+        "primevideo.com",
+        "jiohotstar.com",
+        "hotstar.com",
+        "youtube.com",
+        "youtu.be"
+    )
+
+    if any(domain in url_lower for domain in supported_domains):
         USER_URLS[user_id] = url
+        detect_msg = await message.reply_text(
+            f"📥 Link detected! Fetching details...\n\n"
+            f"🔗 **URL:** `{url}`\n\n"
+            f"🔄 **Processing...**"
+        )
+
+        try:
+            title = await asyncio.wait_for(asyncio.to_thread(_fetch_title, url), timeout=12)
+        except Exception:
+            title = url
+
         keyboard = InlineKeyboardMarkup([
             [
                 InlineKeyboardButton("🎵 Extract MP3 Audio (Recommended)", callback_data="dl|audio|mp3")
@@ -128,7 +157,14 @@ async def get_link(client, message):
                 InlineKeyboardButton("📹 480p Video", callback_data="dl|video|480")
             ]
         ])
-        await message.reply_text("📥 Aha TV link detected! Please select your required format:", reply_markup=keyboard)
+
+        await detect_msg.edit_text(
+            f"📥 **Link Detected! Please select your required format:**\n\n"
+            f"🎬 **Title:** `{title}`\n"
+            f"🔗 **URL:** `{url}`\n\n"
+            f"🔄 **Ready for download...**",
+            reply_markup=keyboard
+        )
     else:
         await message.reply_text("❌ Please send a valid Aha TV link.")
 
