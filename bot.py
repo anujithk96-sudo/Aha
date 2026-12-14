@@ -71,11 +71,7 @@ def get_progress_hook(client, message):
 async def start_command(client, message):
     start_keyboard = InlineKeyboardMarkup([
         [
-            InlineKeyboardButton(
-                "Settings",
-                callback_data="setting",
-                icon_custom_emoji_id=5341715473882955310
-            )
+            InlineKeyboardButton("⚙️ Settings", callback_data="setting")
         ]
     ])
     await message.reply_text(
@@ -105,11 +101,7 @@ async def settings_callback(client, callback_query: CallbackQuery):
 async def back_to_start_callback(client, callback_query: CallbackQuery):
     start_keyboard = InlineKeyboardMarkup([
         [
-            InlineKeyboardButton(
-                "Settings",
-                callback_data="setting",
-                icon_custom_emoji_id=5341715473882955310
-            )
+            InlineKeyboardButton("⚙️ Settings", callback_data="setting")
         ]
     ])
     await callback_query.message.edit_text(
